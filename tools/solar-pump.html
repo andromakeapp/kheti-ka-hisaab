@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>सोलर पंप का हिसाब: सब्सिडी के बाद कितना लगेगा</title>
+<meta name="description" content="PM-KUSUM सोलर पंप पर 60% सब्सिडी, 30% लोन, 10% अपना। डीज़ल से तुलना और कितने साल में पैसा वसूल होगा।">
+<link rel="canonical" href="https://khetihisaab.in/tools/solar-pump.html">
+<meta property="og:title" content="सोलर पंप का हिसाब: सब्सिडी के बाद कितना लगेगा">
+<meta property="og:description" content="PM-KUSUM सोलर पंप पर 60% सब्सिडी, 30% लोन, 10% अपना। डीज़ल से तुलना और कितने साल में पैसा वसूल होगा।">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hi_IN">
+<meta name="theme-color" content="#0b4a2f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/app.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">सीधे सामग्री पर जाएँ</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><b>खेती हिसाब</b><span>Kheti Hisaab</span></a>
+    <nav class="main">
+      <a href="/#tools">कैलकुलेटर</a>
+      <a href="/blog/gehu-lagat-per-bigha.html">गेहूँ लागत</a>
+      <a href="/tools/solar-pump.html">सोलर पंप</a>
+      <a href="/about.html">साइट के बारे में</a>
+    </nav>
+  </div>
+</header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">होम</a> › कैलकुलेटर › सोलर पंप</p>
+<h1>सोलर पंप का हिसाब: सब्सिडी के बाद कितना लगेगा</h1>
+<p class="lede">PM-KUSUM में सोलर पंप पर 60% सब्सिडी (30% केंद्र + 30% राज्य), 30% लोन और 10% अपना पैसा लगता है। नीचे अपना हिसाब देखें और डीज़ल पंप से तुलना करें।</p>
+
+<div class="panel">
+  <div class="grid2">
+    <div><label for="hp">पंप की क्षमता</label><select id="hp"><option value="3">3 HP</option><option value="5" selected>5 HP</option><option value="7.5">7.5 HP</option><option value="10">10 HP</option></select></div>
+    <div><label for="scost">कुल खर्च (₹, सब्सिडी से पहले)</label><input id="scost" type="number" inputmode="numeric" value="350000" step="5000"></div>
+    <div><label for="subpct">सब्सिडी (%)</label><input id="subpct" type="number" inputmode="numeric" value="60"></div>
+    <div><label for="dhrs">पंप साल में कुल कितने घंटे चलता है</label><input id="dhrs" type="number" inputmode="numeric" value="600" step="50"></div>
+    <div><label for="dcons">डीज़ल खपत (लीटर/घंटा)</label><input id="dcons" type="number" inputmode="decimal" value="1.2" step="0.1"></div>
+    <div><label for="drate">डीज़ल का भाव (₹/लीटर)</label><input id="drate" type="number" inputmode="numeric" value="95"></div>
+  </div>
+  <p class="hint">कुल खर्च में पंप, पैनल, स्ट्रक्चर और इंस्टॉलेशन सब जुड़ा है। अपने ज़िले का सरकारी बेंचमार्क रेट अलग हो सकता है।</p>
+</div>
+
+<div class="result">
+  <div class="hint" style="margin-top:0"><span id="r-hp">5 HP</span> सोलर पंप का हिसाब</div>
+  <div class="big" id="r-farmer">,</div>
+  <div class="hint" style="margin-top:2px">आपका कुल हिस्सा (40%), सब्सिडी के बाद</div>
+  <div class="row"><span>सरकारी सब्सिडी</span><b id="r-sub">,</b></div>
+  <div class="row"><span>आपको नक़द देना</span><b id="r-cash">,</b></div>
+  <div class="row"><span>बैंक लोन</span><b id="r-loan">,</b></div>
+  <div class="row"><span>डीज़ल पंप का सालाना खर्च</span><b id="r-diesel">,</b></div>
+  <div class="row"><span>सोलर से सालाना बचत</span><b id="r-saving">,</b></div>
+  <div class="row"><span>पैसा वसूल होने में</span><b id="r-payback">,</b></div>
+</div>
+
+<div class="ad-slot">विज्ञापन की जगह</div>
+
+<h2>सब्सिडी का गणित</h2>
+<p>PM-KUSUM के घटक-B में खर्च का 30% केंद्र सरकार और 30% राज्य सरकार देती है। बाक़ी 40% किसान का हिस्सा होता है, जिसमें आम तौर पर 10% नक़द और 30% बैंक लोन होता है। पहाड़ी और पूर्वोत्तर राज्यों में केंद्र का हिस्सा 50% तक हो सकता है।</p>
+<p>यह प्रतिशत काग़ज़ पर सीधा है, पर ज़मीन पर दो चीज़ें फ़र्क़ डालती हैं: (1) आपके राज्य का बेंचमार्क रेट, और (2) बोर की गहराई। ज़्यादा गहरा बोर हो तो कम HP पर भी बड़ा पैनल लगता है, इसलिए सिर्फ़ HP देखकर दाम तय न करें।</p>
+
+<h2>डीज़ल बनाम सोलर</h2>
+<p>5 HP डीज़ल पंप एक घंटे में करीब 1-1.5 लीटर डीज़ल पीता है। साल में 600 घंटे और ₹95 लीटर के हिसाब से सिर्फ़ डीज़ल पर ₹68,000 के आसपास चला जाता है, पंप की मरम्मत अलग। सोलर में ईंधन का खर्च शून्य होता है, बस साल में एक-दो बार पैनल की सफ़ाई और पंप की सर्विसिंग।</p>
+
+<div class="note"><b>डीलर से पहले जाँचें:</b> अपने राज्य का नोडल पोर्टल (यूपी में UPNEDA), अपना नाम सब्सिडी सूची में है या नहीं, और बेंचमार्क रेट क्या है। एडवांस किसी के निजी खाते में न दें, भुगतान पोर्टल या बैंक के ज़रिए ही करें।</div>
+
+<div class="faq">
+<details><summary>क्या सोलर पंप हर किसान को मिलता है?</summary><p>नहीं। सूची, बिजली कनेक्शन की स्थिति और ज़मीन के काग़ज़ देखे जाते हैं। कई राज्यों में डीज़ल पंप वाले किसानों को प्राथमिकता दी जाती है।</p></details>
+<details><summary>लोन नहीं चाहिए तो?</summary><p>कई राज्यों में पूरा 40% खुद देने का विकल्प होता है। बैंक लोन न लेने पर ब्याज की बचत होती है, पर एक बार में बड़ा पैसा लगाना पड़ता है।</p></details>
+<details><summary>पैनल की सफ़ाई कितनी ज़रूरी है?</summary><p>बहुत। धूल भरे पैनल से 20-30% तक बिजली कम बनती है। हफ़्ते में एक बार साफ़ पानी से धोना काफ़ी है।</p></details>
+</div>
+<div class="toolnav"><a href="/blog/solar-pump-subsidy.html">सब्सिडी की पूरी गाइड</a><a href="/tools/fasal-lagat-munafa.html">लागत-मुनाफ़ा</a><a href="/tools/kcc-byaj.html">KCC ब्याज</a></div>
+<p class="updated">सब्सिडी ढाँचा: PM-KUSUM दिशानिर्देश (MNRE) · दाम अनुमानित, दिसंबर 2026</p>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b style="color:#fff">खेती हिसाब</b><br>
+        खेती का हिसाब-किताब, सीधे मोबाइल पर। सरकारी दरें, लागत और मुनाफ़े का हिसाब आसान भाषा में।
+      </div>
+      <div>
+        <a href="/about.html">साइट के बारे में</a> · <a href="/contact.html">संपर्क</a><br>
+        <a href="/privacy.html">प्राइवेसी पॉलिसी</a> · <a href="/disclaimer.html">डिस्क्लेमर</a>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:13px;color:#9fb5a7">© 2026 खेती हिसाब · सारे आँकड़े अनुमानित हैं। पैसा देने या काग़ज़ भरने से पहले सरकारी पोर्टल पर दर जाँच लें।</p>
+  </div>
+</footer>
+</body>
+</html>

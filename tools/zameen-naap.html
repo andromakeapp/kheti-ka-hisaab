@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ज़मीन नाप कन्वर्टर: बीघा, एकड़, हेक्टेयर, गज</title>
+<meta name="description" content="यूपी के पक्के और कच्चे बीघे को एकड़, हेक्टेयर, वर्ग फुट, गज और डिसमिल में बदलें।">
+<link rel="canonical" href="https://khetihisaab.in/tools/zameen-naap.html">
+<meta property="og:title" content="ज़मीन नाप कन्वर्टर: बीघा, एकड़, हेक्टेयर, गज">
+<meta property="og:description" content="यूपी के पक्के और कच्चे बीघे को एकड़, हेक्टेयर, वर्ग फुट, गज और डिसमिल में बदलें।">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hi_IN">
+<meta name="theme-color" content="#0b4a2f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/app.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">सीधे सामग्री पर जाएँ</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><b>खेती हिसाब</b><span>Kheti Hisaab</span></a>
+    <nav class="main">
+      <a href="/#tools">कैलकुलेटर</a>
+      <a href="/blog/gehu-lagat-per-bigha.html">गेहूँ लागत</a>
+      <a href="/tools/solar-pump.html">सोलर पंप</a>
+      <a href="/about.html">साइट के बारे में</a>
+    </nav>
+  </div>
+</header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">होम</a> › कैलकुलेटर › ज़मीन नाप</p>
+<h1>ज़मीन नाप कन्वर्टर (बीघा, एकड़, हेक्टेयर)</h1>
+<p class="lede">यूपी में ज़मीन बीघे में बोली जाती है, काग़ज़ों में हेक्टेयर और खतौनी में डिसमिल। यहाँ एक नाप डालिए, बाक़ी सब नीचे दिख जाएंगे।</p>
+
+<div class="panel">
+  <div class="grid2">
+    <div><label for="lval">नाप</label><input id="lval" type="number" inputmode="decimal" value="1" step="0.01"></div>
+    <div><label for="lunit">इकाई</label><select id="lunit"><option value="pbigha">बीघा (पक्का)</option><option value="kbigha">बीघा (कच्चा)</option><option value="biswa">बिस्वा</option><option value="acre">एकड़</option><option value="hectare">हेक्टेयर</option><option value="sqm">वर्ग मीटर</option><option value="sqft">वर्ग फुट</option><option value="gaj">गज (वर्ग गज)</option><option value="dismil">डिसमिल</option></select></div>
+  </div>
+</div>
+
+<div class="result" id="r-land">
+  <div class="hint" style="margin-top:0">बराबर नाप</div>
+</div>
+
+<div class="ad-slot">विज्ञापन की जगह</div>
+
+<h2>यूपी में बीघा कितना होता है</h2>
+<p>यूपी में एक <b>पक्का बीघा</b> लगभग 2,529 वर्ग मीटर यानी 0.625 एकड़ का होता है। एक पक्के बीघे में 20 बिस्वा होते हैं, और एक पक्का बीघा तीन <b>कच्चे बीघे</b> के बराबर माना जाता है। एक एकड़ में 1.6 पक्के बीघे आते हैं।</p>
+<p>गाँव में लोग "बीघा" बोलते हैं तो पक्का बीघा मतलब होता है, पर हर इलाक़े में बोलचाल का नाप थोड़ा अलग हो सकता है। इसलिए खरीद-बिक्री में खतौनी और राजस्व विभाग के नाप को ही मान्यता मिलती है, बोली का बीघा नहीं।</p>
+
+<h2>डिसमिल क्यों ज़रूरी है</h2>
+<p>खतौनी और बैनामे में ज़मीन हेक्टेयर या डिसमिल में लिखी होती है। एक एकड़ में 100 डिसमिल होते हैं, यानी 1 डिसमिल लगभग 40.5 वर्ग मीटर। अगर काग़ज़ में 0.2046 हेक्टेयर लिखा है तो वो करीब 20.46 डिसमिल या 0.5 एकड़ के आसपास बैठता है, यह कन्वर्टर उसी को साफ़ करता है।</p>
+
+<div class="note"><b>ज़रूरी:</b> यह कन्वर्टर यूपी के मानक नाप पर बना है। दूसरे राज्यों का बीघा अलग होता है (बिहार, मध्य प्रदेश, राजस्थान सबमें फ़र्क़ है)। ज़मीन खरीदने, बँटवारे या बैनामे से पहले लेखपाल या राजस्व विभाग से नाप की पुष्टि कराएँ।</div>
+
+<div class="faq">
+<details><summary>1 एकड़ में कितने बीघे होते हैं?</summary><p>यूपी के पक्के बीघे में 1 एकड़ = 1.6 बीघा, यानी 1 बीघा = 0.625 एकड़। कच्चे बीघे में 1 एकड़ = लगभग 4.8 कच्चे बीघे।</p></details>
+<details><summary>1 हेक्टेयर में कितना बीघा?</summary><p>1 हेक्टेयर = 2.47 एकड़ = लगभग 3.95 पक्के बीघे।</p></details>
+<details><summary>खतौनी में नाप कहाँ देखें?</summary><p>यूपी भूलेख (upbhulekh.gov.in) पर खतौनी देखें, उसमें रकबा हेक्टेयर में लिखा होता है। उसी को यहाँ डालकर बीघे में बदल सकते हैं।</p></details>
+</div>
+<div class="toolnav"><a href="/tools/fasal-lagat-munafa.html">लागत-मुनाफ़ा</a><a href="/tools/kcc-byaj.html">KCC ब्याज</a><a href="/tools/solar-pump.html">सोलर पंप</a></div>
+<p class="updated">यूपी मानक नाप · जाँच: 20 दिसंबर 2026</p>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b style="color:#fff">खेती हिसाब</b><br>
+        खेती का हिसाब-किताब, सीधे मोबाइल पर। सरकारी दरें, लागत और मुनाफ़े का हिसाब आसान भाषा में।
+      </div>
+      <div>
+        <a href="/about.html">साइट के बारे में</a> · <a href="/contact.html">संपर्क</a><br>
+        <a href="/privacy.html">प्राइवेसी पॉलिसी</a> · <a href="/disclaimer.html">डिस्क्लेमर</a>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:13px;color:#9fb5a7">© 2026 खेती हिसाब · सारे आँकड़े अनुमानित हैं। पैसा देने या काग़ज़ भरने से पहले सरकारी पोर्टल पर दर जाँच लें।</p>
+  </div>
+</footer>
+</body>
+</html>

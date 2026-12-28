@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>फसल बीमा प्रीमियम कैलकुलेटर (PMFBY)</title>
+<meta name="description" content="खरीफ 2%, रबी 1.5%, बागवानी 5% — अपनी फसल का बीमा प्रीमियम और बीमित रकम निकालें।">
+<link rel="canonical" href="https://khetihisaab.in/tools/fasal-bima-premium.html">
+<meta property="og:title" content="फसल बीमा प्रीमियम कैलकुलेटर (PMFBY)">
+<meta property="og:description" content="खरीफ 2%, रबी 1.5%, बागवानी 5% — अपनी फसल का बीमा प्रीमियम और बीमित रकम निकालें।">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hi_IN">
+<meta name="theme-color" content="#0b4a2f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/app.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">सीधे सामग्री पर जाएँ</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><b>खेती हिसाब</b><span>Kheti Hisaab</span></a>
+    <nav class="main">
+      <a href="/#tools">कैलकुलेटर</a>
+      <a href="/blog/gehu-lagat-per-bigha.html">गेहूँ लागत</a>
+      <a href="/tools/solar-pump.html">सोलर पंप</a>
+      <a href="/about.html">साइट के बारे में</a>
+    </nav>
+  </div>
+</header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">होम</a> › कैलकुलेटर › फसल बीमा प्रीमियम</p>
+<h1>फसल बीमा प्रीमियम कैलकुलेटर (PMFBY)</h1>
+<p class="lede">प्रधानमंत्री फसल बीमा योजना में किसान का हिस्सा तय है, खरीफ 2%, रबी 1.5%, बागवानी 5%. अपनी फसल का बीमा प्रीमियम नीचे देखें।</p>
+
+<div class="panel">
+  <label for="season">मौसम</label>
+  <select id="season"><option value="rabi">रबी (गेहूँ, सरसों, चना), 1.5%</option><option value="kharif">खरीफ (धान, मक्का, बाजरा), 2%</option><option value="comm">बागवानी / नक़दी फसल, 5%</option></select>
+  <div class="grid2">
+    <div><label for="barea">बोई गई ज़मीन</label><input id="barea" type="number" inputmode="decimal" value="1" step="0.25"></div>
+    <div><label for="bunit">नाप</label><select id="bunit"><option value="acre">एकड़</option><option value="bigha">बीघा (पक्का)</option><option value="hectare">हेक्टेयर</option></select></div>
+    <div><label for="byield">पैदावार (क्विंटल)</label><input id="byield" type="number" inputmode="decimal" value="16"></div>
+    <div><label for="bprice">बाज़ार भाव (₹/क्विंटल)</label><input id="bprice" type="number" inputmode="numeric" value="2610"></div>
+  </div>
+  <p class="hint">पैदावार और भाव प्रति एकड़/बीघा के हिसाब से डालें, जैसे नाप चुना है वैसे ही।</p>
+</div>
+
+<div class="result">
+  <div class="hint" style="margin-top:0">आपका प्रीमियम</div>
+  <div class="big" id="r-prem">,</div>
+  <div class="row"><span>बीमित रकम (Sum Insured)</span><b id="r-si">,</b></div>
+  <div class="row"><span>आपका हिस्सा</span><b id="r-rate">,</b></div>
+  <div class="row"><span>50% नुक़सान पर मिल सकता है</span><b id="r-claim">,</b></div>
+  <div class="row"><span>75% नुक़सान पर मिल सकता है</span><b id="r-claim2">,</b></div>
+</div>
+
+<div class="ad-slot">विज्ञापन की जगह</div>
+
+<h2>बीमित रकम क्या होती है</h2>
+<p>बीमित रकम = ज़मीन × पैदावार × भाव। यानी आपकी फसल की कुल बाज़ार क़ीमत। प्रीमियम इसी रकम का तय प्रतिशत होता है। बाक़ी प्रीमियम सरकार उठाती है, इसीलिए किसान को हज़ारों की जगह सैकड़ों रुपये लगते हैं।</p>
+<p>उदाहरण: एक एकड़ गेहूँ, 16 क्विंटल प्रति एकड़, ₹2,610 भाव (गेहूँ MSP, सीज़न 2027-28) = बीमित रकम ₹41,760. रबी का 1.5% = <b>₹626 प्रीमियम</b>. यही बीमा बाज़ार दर पर लिया जाए तो कई हज़ार का होता।</p>
+
+<h2>जो लोग बीमा छोड़ देते हैं</h2>
+<ul>
+  <li><b>"हमारी फसल खराब नहीं होती":</b> ओले, बारिश और कीट का नुक़सान पहले से नहीं पता चलता। एक सीज़न का नुक़सान तीन साल का प्रीमियम खा जाता है।</li>
+  <li><b>"क्लेम मिलता ही नहीं":</b> ज़्यादातर क्लेम इसलिए रुकते हैं कि नुक़सान की सूचना समय पर नहीं दी जाती। 72 घंटे के नियम की गाइड पढ़ें।</li>
+  <li><b>"काग़ज़ बहुत हैं":</b> असल में खतौनी, आधार, बैंक पासबुक और बोई गई फसल की जानकारी, बस इतना ही।</li>
+</ul>
+
+<div class="note"><b>ध्यान दें:</b> यह कैलकुलेटर सिर्फ़ किसान के हिस्से का अंदाज़ा देता है। पक्का प्रीमियम बैंक/CSC या pmfby.gov.in के कैलकुलेटर पर आपकी फसल, ज़िले और बीमित रकम के हिसाब से निकलता है। क्लेम का असली हिसाब पैदावार के आधार पर होता है, ऊपर दिया आँकड़ा सिर्फ़ समझने के लिए है।</div>
+
+<div class="faq">
+<details><summary>बीमा कब तक करा सकते हैं?</summary><p>खरीफ की बुवाई के मौसम में और रबी की बुवाई के मौसम में, तारीख़ें हर साल बदलती हैं और राज्य के हिसाब से अलग होती हैं। बुवाई के 10 दिन के अंदर बीमा कराना सबसे सुरक्षित है।</p></details>
+<details><summary>प्रीमियम कहाँ जमा होता है?</summary><p>बैंक, CSC केंद्र, या pmfby.gov.in पर खुद। पैसा किसी दलाल या एजेंट को नक़द न दें, रसीद ज़रूर लें।</p></details>
+<details><summary>पूरा नुक़सान हो जाए तो?</summary><p>स्थानीय कृषि विभाग को सूचना दें और सर्वे की माँग करें। सरकारी अधिकारी की रिपोर्ट के बाद ही क्लेम बनता है।</p></details>
+</div>
+<div class="toolnav"><a href="/blog/pmfby-claim.html">क्लेम की गाइड</a><a href="/tools/fasal-lagat-munafa.html">लागत-मुनाफ़ा</a><a href="/tools/kcc-byaj.html">KCC ब्याज</a></div>
+<p class="updated">दरें: PMFBY दिशानिर्देश (खरीफ 2%, रबी 1.5%, बागवानी 5%) · जाँच: 20 दिसंबर 2026</p>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b style="color:#fff">खेती हिसाब</b><br>
+        खेती का हिसाब-किताब, सीधे मोबाइल पर। सरकारी दरें, लागत और मुनाफ़े का हिसाब आसान भाषा में।
+      </div>
+      <div>
+        <a href="/about.html">साइट के बारे में</a> · <a href="/contact.html">संपर्क</a><br>
+        <a href="/privacy.html">प्राइवेसी पॉलिसी</a> · <a href="/disclaimer.html">डिस्क्लेमर</a>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:13px;color:#9fb5a7">© 2026 खेती हिसाब · सारे आँकड़े अनुमानित हैं। पैसा देने या काग़ज़ भरने से पहले सरकारी पोर्टल पर दर जाँच लें।</p>
+  </div>
+</footer>
+</body>
+</html>
